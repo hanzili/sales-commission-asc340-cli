@@ -1,0 +1,15 @@
+Deal ID,Close Date,Account Name,AE Rep,Split Rep,Split %,ACV,Term Months,Discount %,Clawback,Clawback Original Commission,Payment Collected,SPIFF
+OPP-4011,2026-10-08,Northstar Logistics Group,Maya Chen,Devon Brooks,15,75000,24,5,false,,true,0
+OPP-4024,2026-10-22,Meridian BioLabs Inc.,Maya Chen,Devon Brooks,15,85000,36,8,false,,true,1000
+OPP-4041,2026-11-12,Veridian Cloud Systems,Maya Chen,,0,70000,12,10,false,,true,0
+OPP-4068,2026-12-03,Crestline Financial Corp,Maya Chen,Devon Brooks,15,55000,24,4,false,,true,500
+OPP-4089,2026-12-19,Helios Robotics Global,Maya Chen,Devon Brooks,15,45000,36,6,false,,true,1500
+OPP-4019,2026-10-18,Harborview Health Tech,Jordan Patel,Devon Brooks,15,32000,12,12,false,,true,0
+OPP-4053,2026-11-21,Redwood Retail Analytics,Jordan Patel,,0,28000,24,7,false,,true,0
+OPP-4077,2026-12-11,SilverPeak Energy LLC,Jordan Patel,Devon Brooks,15,22000,12,10,false,,false,0
+OPP-4005,2026-10-04,Stratos Aerospace Dynamics,Elena Rostova,Devon Brooks,15,110000,36,9,false,,true,0
+OPP-4032,2026-11-02,Apex Industrial Robotics,Elena Rostova,Devon Brooks,15,95000,24,11,false,,true,0
+OPP-4061,2026-11-28,Pinnacle Freight Systems,Elena Rostova,,0,65000,24,22,false,,true,0
+OPP-4082,2026-12-15,Vanguard BioDiagnostics,Elena Rostova,Devon Brooks,15,45000,36,5,false,,true,1000
+OPP-3912-CLAW,2026-12-20,Kestrel Media Group (90d Churn),Elena Rostova,,0,45000,24,0,true,4500,false,0
+OPP-4094,2026-12-27,Cascade Supply Software,Devon Brooks,,0,18000,12,0,false,,true,500

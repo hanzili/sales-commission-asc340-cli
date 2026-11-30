@@ -1,0 +1,95 @@
+{
+  "companyName": "CloudScale B2B SaaS Inc.",
+  "periodLabel": "2026 Q4 (Oct–Dec)",
+  "closeDate": "2026-12-31",
+  "acceleratorMode": "marginal",
+  "commissionBasis": "bookings",
+  "splitMode": "overlay",
+  "multiYearMultiplier24Mo": 1.1,
+  "multiYearMultiplier36Mo": 1.25,
+  "discountGuardrailPct": 20,
+  "tiers": [
+    {
+      "id": "tier-1",
+      "label": "0%–50% Base / Decelerator",
+      "minAttainmentPct": 0,
+      "maxAttainmentPct": 50,
+      "ratePct": 8
+    },
+    {
+      "id": "tier-2",
+      "label": "50%–100% Core Quota",
+      "minAttainmentPct": 50,
+      "maxAttainmentPct": 100,
+      "ratePct": 10
+    },
+    {
+      "id": "tier-3",
+      "label": "100%–125% Accelerator",
+      "minAttainmentPct": 100,
+      "maxAttainmentPct": 125,
+      "ratePct": 15
+    },
+    {
+      "id": "tier-4",
+      "label": "125%+ Super-Accelerator",
+      "minAttainmentPct": 125,
+      "maxAttainmentPct": null,
+      "ratePct": 20
+    }
+  ],
+  "asc340": {
+    "enabled": true,
+    "benefitPeriodMonths": 36,
+    "practicalExpedientEnabled": true,
+    "employerPayrollTaxPct": 7.65,
+    "includePayrollTaxInCapitalization": true,
+    "amortizeMonthsInCurrentClose": 1
+  },
+  "reps": [
+    {
+      "id": "rep-maya",
+      "name": "Maya Chen",
+      "role": "Senior AE",
+      "quotaDollars": 250000,
+      "baseSalaryDollars": 120000,
+      "variableOteDollars": 120000,
+      "drawType": "none",
+      "drawAmountDollars": 0,
+      "priorDrawBalanceDollars": 0
+    },
+    {
+      "id": "rep-jordan",
+      "name": "Jordan Patel",
+      "role": "Ramp AE",
+      "quotaDollars": 150000,
+      "baseSalaryDollars": 90000,
+      "variableOteDollars": 90000,
+      "drawType": "recoverable",
+      "drawAmountDollars": 10000,
+      "priorDrawBalanceDollars": 1500
+    },
+    {
+      "id": "rep-elena",
+      "name": "Elena Rostova",
+      "role": "Enterprise AE",
+      "quotaDollars": 300000,
+      "baseSalaryDollars": 145000,
+      "variableOteDollars": 145000,
+      "drawType": "none",
+      "drawAmountDollars": 0,
+      "priorDrawBalanceDollars": 0
+    },
+    {
+      "id": "rep-devon",
+      "name": "Devon Brooks",
+      "role": "SDR",
+      "quotaDollars": 120000,
+      "baseSalaryDollars": 65000,
+      "variableOteDollars": 35000,
+      "drawType": "none",
+      "drawAmountDollars": 0,
+      "priorDrawBalanceDollars": 0
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "name": "sales-commission-asc340-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency, 100% offline Node.js CLI & ESM library for SaaS sales commission calculations (marginal bracket vs. retroactive cliff accelerators, multi-year multipliers, SDR/SE splits, recoverable/non-recoverable draws, 90-day churn clawbacks, cash-collected deferrals), ASC 340-40 deferred commission capitalization & amortization schedules, and balanced QBO/Xero/NetSuite ERP journal entries.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "bin": {
+    "sales-commission-asc340": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "sales-commission",
+    "revops",
+    "asc-340-40",
+    "quota-accelerator",
+    "saas-accounting",
+    "clawback",
+    "payroll",
+    "accounting",
+    "nodejs",
+    "cli"
+  ],
+  "author": "hanzili",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "homepage": "https://commissions.hanzilla.co",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hanzili/sales-commission-asc340-cli.git"
+  }
+}
